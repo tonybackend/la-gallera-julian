@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Gallera de Julián | Aporte Genético</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
+</head>
+<body>
+
+    <header class="header-gallera">
+        <h1>La Gallera de Julián</h1>
+        <p>Documentación, Genética y Análisis de Combate</p>
+    </header>
+
+    <main id="blog-container">
+        <div class="cargando">Cargando bitácora...</div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 - Aporte a la genética del gallo de combate</p>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+      // Este pequeño código es para que cuando Julián se loguee, lo mande al panel
+      if (window.netlifyIdentity) {
+        window.netlifyIdentity.on("init", user => {
+          if (!user) {
+            window.netlifyIdentity.on("login", () => {
+              document.location.href = "/admin/";
+            });
+          }
+        });
+      }
+    </script>
+</body>
+</html>
